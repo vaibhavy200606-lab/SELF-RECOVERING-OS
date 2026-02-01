@@ -51,4 +51,19 @@ The simulation mimics real OS subsystems and demonstrates how **self-healing pri
 ---
 
 ## 🧩 Conceptual Architecture
++-----------------------+
+| Process Manager |
++----------+------------+
+|
++----------v------------+
+| Health Monitor |
++----------+------------+
+|
++----------v------------+
+| Fault Detection Unit |
++----------+------------+
+|
++----------v------------+
+| Recovery Manager |
++-----------------------+
 
